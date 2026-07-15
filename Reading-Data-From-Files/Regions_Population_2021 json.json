@@ -1,0 +1,39 @@
+{
+    "Regions": [
+        {
+            "ID": 1,
+            "RegionName": "Mediterranean",
+            "Population": 10888766
+        },
+        {
+            "ID": 2,
+            "RegionName": "Eastern Anatolia",
+            "Population": 6038331
+        },
+        {
+            "ID": 3,
+            "RegionName": "Aegean",
+            "Population": 10263869
+        },
+        {
+            "ID": 4,
+            "RegionName": "Southeastern Anatolia",
+            "Population": 8911662
+        },
+        {
+            "ID": 5,
+            "RegionName": "Central Anatolia",
+            "Population": 13072436
+        },
+        {
+            "ID": 6,
+            "RegionName": "Black Sea",
+            "Population": 7969202
+        },
+        {
+            "ID": 7,
+            "RegionName": "Marmara",
+            "Population": 26302134
+        }
+    ]
+}

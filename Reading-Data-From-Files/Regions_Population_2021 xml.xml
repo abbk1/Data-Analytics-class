@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Regions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="4a_XML_Region_Population.xsd">
+  <Region xsi:AttributeNo="Generated" GeneratedDate="2022-07-14T16:14:48">
+    <ID>1</ID>
+    <RegionName>Mediterranean</RegionName>
+    <Population>10888766</Population>
+  </Region>
+  <Region xsi:AttributeNo="Generated" GeneratedDate="2022-07-14T16:14:48">
+    <ID>2</ID>
+    <RegionName>Eastern Anatolia</RegionName>
+    <Population>6038331</Population>
+  </Region>
+  <Region xsi:AttributeNo="Generated" GeneratedDate="2022-07-14T16:14:48">
+    <ID>3</ID>
+    <RegionName>Aegean</RegionName>
+    <Population>10263869</Population>
+  </Region>
+  <Region xsi:AttributeNo="Generated" GeneratedDate="2022-07-14T16:14:48">
+    <ID>4</ID>
+    <RegionName>Southeastern Anatolia</RegionName>
+    <Population>8911662</Population>
+  </Region>
+  <Region xsi:AttributeNo="Generated" GeneratedDate="2022-07-14T16:14:48">
+    <ID>5</ID>
+    <RegionName>Central Anatolia</RegionName>
+    <Population>13072436</Population>
+  </Region>
+  <Region xsi:AttributeNo="Generated" GeneratedDate="2022-07-14T16:14:48">
+    <ID>6</ID>
+    <RegionName>Black Sea</RegionName>
+    <Population>7969202</Population>
+  </Region>
+  <Region xsi:AttributeNo="Generated" GeneratedDate="2022-07-14T16:14:48">
+    <ID>7</ID>
+    <RegionName>Marmara</RegionName>
+    <Population>26302134</Population>
+  </Region>
+</Regions>
